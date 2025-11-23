@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant Menu</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <a href="index.html" class="logo">🍔 Food Delivery</a>
+            <div class="nav-links">
+                <a href="index.html">Restaurants</a>
+                <a href="checkout.html">Checkout</a>
+                <a href="admin.html">Admin</a>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem;">
+            <h2>Menu</h2>
+            <button id="proceed-btn">Proceed to Checkout</button>
+        </div>
+        <div id="menu-list">
+            <!-- Menu items will be loaded here by JS -->
+        </div>
+    </main>
+    <script src="js/api.js"></script>
+    <script src="js/app.js"></script>
+</body>
+
+</html>

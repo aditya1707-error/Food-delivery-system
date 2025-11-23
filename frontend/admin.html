@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <a href="index.html" class="logo">🍔 Food Delivery</a>
+            <div class="nav-links">
+                <a href="index.html">Restaurants</a>
+                <a href="checkout.html">Checkout</a>
+                <a href="admin.html" class="active">Admin</a>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <h2>Admin Dashboard</h2>
+
+        <div class="admin-section">
+            <h3>Add New Restaurant</h3>
+            <form id="add-restaurant-form">
+                <input type="text" name="name" placeholder="Restaurant Name" required>
+                <input type="text" name="address" placeholder="Address" required>
+                <input type="text" name="phone" placeholder="Phone">
+                <button type="submit">Add Restaurant</button>
+            </form>
+        </div>
+
+        <div class="admin-section">
+            <h3>Add Menu Item</h3>
+            <form id="add-menu-item-form">
+                <select id="restaurant-select" name="restaurant_id" required>
+                    <option value="">Select Restaurant</option>
+                </select>
+                <input type="text" name="name" placeholder="Item Name" required>
+                <input type="text" name="description" placeholder="Description">
+                <input type="number" name="price" step="0.01" placeholder="Price" required>
+                <button type="submit">Add Menu Item</button>
+            </form>
+        </div>
+    </main>
+    <script src="js/api.js"></script>
+    <script src="js/app.js"></script>
+</body>
+
+</html>

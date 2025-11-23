@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Menu Items - Food Delivery</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <style>
+        .admin-section {
+            background: white;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <a href="index.html" class="logo">Food Delivery</a>
+            <div class="nav-links">
+                <a href="index.html">Restaurants</a>
+                <a href="checkout.html">Checkout</a>
+                <a href="admin.html">Admin</a>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <div class="admin-section">
+            <h2>Add Menu Item</h2>
+            <form id="add-menu-item-form">
+                <select id="restaurant-select" name="restaurant_id" required>
+                    <option value="">Select Restaurant</option>
+                </select>
+                <input type="text" name="name" placeholder="Item Name" required>
+                <input type="text" name="description" placeholder="Description">
+                <input type="number" name="price" step="0.01" placeholder="Price" required>
+                <button type="submit">Add Menu Item</button>
+            </form>
+        </div>
+    </main>
+    <script src="js/api.js"></script>
+    <script src="js/admin.js"></script>
+</body>
+
+</html>
